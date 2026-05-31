@@ -58,5 +58,5 @@ java ClacultorDrag
 ![Calculator DRAG DROP](https://github.com/mohamedramadan1312/Java-Calculator/raw/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9%202025-10-02%20221246.png)
 🔗 Connect With Me
 GitHub Profile: @mohamedramadan1312
-LinkedIn: Mohamed Ramadan
+LinkedIn:  linkedin.com/in/mohamed-ramadan-mral
 Email: mohamedsene097@gmail.com
