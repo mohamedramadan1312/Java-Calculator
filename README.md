@@ -14,7 +14,7 @@ A multi-paradigm calculator project built in **Java** to demonstrate various sof
 ---
 
 ## 🛠️ Features
-- **Core Operations:** Addition (➕), Subtraction (➖), Multiplication (✖️), and Division (➗) with built-in zero-division error handling.
+- **Core Operations:** Addition (➕), Subtraction (➖), Multiplication (✖️), and Division (➗).
 - **Architectural Diversity:** Compares procedural CLI with event-driven GUI programming.
 - **Modern Look & Feel:** Structured and responsive Swing UI components.
 
